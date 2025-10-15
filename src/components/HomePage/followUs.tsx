@@ -83,7 +83,7 @@ export const FollowUs = () => {
 
 
 import { Button } from "@/components/ui/button";
-import { frame, motion, useMotionValue, useSpring } from "motion/react";
+import { frame, motion, useMotionValue} from "motion/react";
 import { RefObject, useEffect, useRef } from "react";
 const MotionButton = motion.create(Button);
 export function Drag() {
@@ -97,7 +97,7 @@ export function Drag() {
   );
 }
 
-const spring = { damping: 3, stiffness: 50, restDelta: 0.001 };
+
 
 export function useFollowPointer(ref: RefObject<HTMLButtonElement | null>) {
   const x = useMotionValue(0);

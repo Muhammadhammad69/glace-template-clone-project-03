@@ -3,7 +3,6 @@ import React, { useEffect } from "react";
 import { Wrapper } from "../wrapper";
 import Image from "next/image";
 import { motion } from "motion/react";
-import { Motion } from "../motion";
 import { BlogCard } from "../cards/blogCard";
 import blogs from "@/components/blog.json";
 import { BlogCarousel } from "@/components/HomePage/blogCarousel";
@@ -11,7 +10,7 @@ import Link from "next/link";
 import { slug } from "@/utils/helperFunction";
 import AOS from 'aos';
 import 'aos/dist/aos.css';
-const MotionImage = motion.create(Image);
+
 export const HomeBlogs = () => {
    useEffect(() => {
        AOS.init({ once: true, delay: 300, duration: 1000 });
@@ -22,7 +21,7 @@ export const HomeBlogs = () => {
         <div className="pt-[40px] xs:pt-[60px] md:pt-[120px] lg:pt-[160px] pb-[40px] xs:pb-[60px] md:pb-[120px] lg:pb-[160px] flex flex-col gap-[80px]">
           <div data-aos="fade-up">
             <h2 className="text-[40px] xs:text-[64px] md:text-[84px] lg:text-[96px] font-bold font-oswald text-dark-blue relative leading-[1] tracking-[-1.96px] uppercase text-center">
-              SWEETAHOLIC'S PRESS
+              SWEETAHOLIC&apos;S PRESS
             </h2>
           </div>
           <div className="lg:hidden" data-aos="fade-up">

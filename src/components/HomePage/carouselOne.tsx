@@ -137,9 +137,9 @@ export const CarouselOne = () =>{
         navigation={false}
         onInit={(swiper) => {
           // Link refs after swiper initialization
-          // @ts-ignore
+          // @ts-expect-error
           swiper.params.navigation.prevEl = prevRef.current;
-          // @ts-ignore
+          // @ts-expect-error
           swiper.params.navigation.nextEl = nextRef.current;
           swiper.navigation.init();
           swiper.navigation.update();

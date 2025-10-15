@@ -16,7 +16,7 @@ export const Nutrition = () => {
         <div className="pt-[40px] xs:pt-[60px] md:pt-[120px] lg:pt-[160px] w-full ">
           <div className="mb-[36px] flex items-center justify-center flex-col ">
             <h2 className="text-[40px] xs:text-[64px] md:text-[84px] lg:text-[96px] font-bold font-oswald text-dark-blue relative leading-[1] tracking-[-1.96px] uppercase text-center" data-aos="fade-up">
-              The Glace's Nutrition
+              The Glace&apos;s Nutrition
             </h2>
             <div className="sm:hidden max-w-[80%] pt-[50px]" data-aos="fade-up">
                 <p className ="font-oswald text-[16px] sm:text-[20px] text-center text-dark-blue leading-[1.4] font-[400] " >At Glace, we believe in savoring every moment. While ice cream is a treat, we also understand the importance of balance</p>

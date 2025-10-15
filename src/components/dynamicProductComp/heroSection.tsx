@@ -1,6 +1,5 @@
 import React from "react";
 
-import Marquee from "react-fast-marquee";
 import { WaveComponent } from "../waveComponent";
 
 export const HeroSection = ({bgImageD, color}: {bgImageD: string, color: string}) => {

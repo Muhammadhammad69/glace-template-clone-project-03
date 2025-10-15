@@ -27,6 +27,7 @@ const slides = [
 
 export const HoverCarousel = ({type}: {type: "home" | "about"}) => {
   const [activeIndex, setActiveIndex] = useState(0);
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const swiperRef = useRef<any>(null);
 
   // Function to handle hover

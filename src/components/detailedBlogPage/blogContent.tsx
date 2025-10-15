@@ -47,22 +47,22 @@ export const BlogContent = ({blog}:{blog:BlogType}) => {
               <p data-aos="fade-up">
                 At Glace, we believe that the secret to truly exceptional ice
                 cream lies not just in the recipes, but in the very foundation
-                of what we use: our ingredients. We're passionate about creating
+                of what we use: our ingredients. We&apos;re passionate about creating
                 flavors that sing, textures that delight, and an overall
                 experience that leaves you wanting more. To achieve this, we go
                 the extra mile to source the absolute finest ingredients, and
-                today, we're taking you behind the scenes to show you just how
+                today, we&apos;re taking you behind the scenes to show you just how
                 we do it.
               </p>
               <h2 className= "mt-[24px] xs:mt-[36px] lg:mt-[48px] md:mt-[80px] mb-[18px] xs:mb-[28px] text-[22px] xs:text-[24px] md:text-[32px] font-bold leading-[1] " data-aos="fade-up">
                 The Importance of Quality
               </h2>
               <p data-aos="fade-up">
-                For us, "quality ingredients" isn't just a buzzword - it's a
+                For us, &quot;quality ingredients&quot; isn&apos;t just a buzzword - it&apos;s a
                 core principle that guides every decision we make. We understand
                 that the freshness and caliber of our ingredients directly
-                impact the final taste and texture of our ice cream. That's why
-                we've established strong relationships with local farmers,
+                impact the final taste and texture of our ice cream. That&apos;s why
+                we&apos;ve established strong relationships with local farmers,
                 trusted suppliers, and ethical producers who share our
                 commitment to excellence.
               </p>
@@ -82,7 +82,7 @@ export const BlogContent = ({blog}:{blog:BlogType}) => {
                 When it comes to our fruit-based flavors, we prioritize sourcing
                 locally whenever the season allows. Imagine the vibrant burst of
                 a perfectly ripe strawberry or the sweet tang of a freshly
-                picked raspberry. These flavors shine brightest when they're at
+                picked raspberry. These flavors shine brightest when they&apos;re at
                 their peak.
               </p>
               <h2 className="mt-[24px] lg:mt-[32px] mb-[16px] lg:mb-[20px] text-[18px] md:text-[20px] font-bold leading-[1] " data-aos="fade-up">
@@ -99,7 +99,7 @@ export const BlogContent = ({blog}:{blog:BlogType}) => {
               </h2>
               <p data-aos="fade-up"> 
                 Take, for example, our Madagascar Vanilla Bean ice cream. We
-                don't just use vanilla extract; we source whole vanilla beans.
+                don&apos;t just use vanilla extract; we source whole vanilla beans.
                 We can trace these beans back to the farms where they were
                 carefully cultivated and hand-picked. The aroma that fills our
                 kitchen when these beans are cracked open is a testament to

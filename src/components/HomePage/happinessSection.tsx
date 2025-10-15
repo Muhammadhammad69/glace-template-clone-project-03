@@ -42,10 +42,10 @@ export const HappinessSection = () => {
                     {" "}
                     At Glace
                   </span>
-                  , we're not just making ice cream, we're crafting little
-                  pockets of pure joy. We believe life's too short for boring
-                  desserts, so we're mixing up wild and wonderful flavors
-                  that'll make your tastebuds do a happy dance.
+                  , we&apos;re not just making ice cream, we&apos;re crafting little
+                  pockets of pure joy. We believe life&apos;s too short for boring
+                  desserts, so we&apos;re mixing up wild and wonderful flavors
+                  that&apos;ll make your tastebuds do a happy dance.
                 </p>
                 <Image
                   src={"/author.webp"}

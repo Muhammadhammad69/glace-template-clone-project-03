@@ -1,6 +1,6 @@
 import React from "react";
 import { ScoopOfPraise } from "../HomePage/scoopOfPraise";
-import { WaveComponent } from "../waveComponent";
+
 
 export const ProductReviewSection = ({ color }: { color: string }) => {
   return (

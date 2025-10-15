@@ -2,7 +2,7 @@
 import React, { useEffect } from "react";
 import { Wrapper } from "@/components/wrapper";
 import {Button} from "@/components/ui/button"
-import Marquee from "react-fast-marquee"; "react-fast-marquee"
+import Marquee from "react-fast-marquee";
 import Image from "next/image";
 import AOS from 'aos';
 import 'aos/dist/aos.css';

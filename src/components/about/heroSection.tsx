@@ -19,7 +19,7 @@ export const AboutHeroSection = () => {
               The Scoop of Happiness
             </h1>
             <p className="text-[16px] md:text-[18px] lg:text-[20px] text-center font-normal ">
-              Discover the passion behind our creations and how we're reshaping
+              Discover the passion behind our creations and how we&quot;re reshaping
               the ice cream experience.
             </p>
           </div>

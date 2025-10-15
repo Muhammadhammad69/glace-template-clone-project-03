@@ -1,10 +1,10 @@
 "use client";
-import React, { useEffect, useState } from "react";
+import React, { useEffect } from "react";
 import { motion, useAnimation, useScroll, useTransform } from "motion/react";
 import { Header } from "@/components/commonComponents/header";
 import Image from "next/image";
 import Marquee from "react-fast-marquee";
-const MotionImage = motion.create(Image);
+
 export const HeroSection = () => {
   const { scrollYProgress } = useScroll();
   const controls1 = useAnimation();

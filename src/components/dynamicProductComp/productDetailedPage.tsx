@@ -85,6 +85,7 @@ export const ProductDetailedPage = ({ product }: { product: ProductType }) => {
 export const Accordin = ({ color }: { color: string }) => {
   const [openSection, setOpenSection] = useState("ingredients");
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
   const toggleSection = (section: any) => {
     setOpenSection((prev) => (prev === section ? prev : section));
   };

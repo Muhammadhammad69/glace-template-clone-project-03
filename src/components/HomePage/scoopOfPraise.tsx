@@ -55,7 +55,7 @@ export const ScoopOfPraise =({color, bgImage, bgColor}: {color: string, bgImage?
               />
               <div className="p-[16px_0] xs:py-[18px] md:p-[24px_15px] box-border text-dark-blue ">
                 <p className="text-[14px] xs:text-[16px] md:text-[20px] leading-[1.4] text-dark-blue">
-                  Glace is pure magic in a scoop! The best ice cream I've ever
+                  Glace is pure magic in a scoop! The best ice cream I&apos;ve ever
                   had.
                 </p>
                 <p className=" text-[20px] xs:text-[24px] md:text-[28px] leading-[1] -rotate-6  ml-auto max-w-[66px] xs:max-w-[102px] mt-[16px] text-right text-pink-color ">
@@ -98,7 +98,7 @@ export const ScoopOfPraise =({color, bgImage, bgColor}: {color: string, bgImage?
               />
               <div className="p-[16px_0] xs:py-[18px] md:p-[24px_15px] box-border ">
                 <p className="text-[14px] xs:text-[16px] md: leading-[1.4] text-dark-blue">
-                  The unique flavors are incredible. I'm hooked!
+                  The unique flavors are incredible. I&apos;m hooked!
                 </p>
                 <p className="text-[20px] xs:text-[24px] md:text-[28px] leading-[1] -rotate-6  ml-auto max-w-[66px] xs:max-w-[102px] mt-[16px] text-right text-pink-color ">
                   David L.
@@ -140,7 +140,7 @@ export const ScoopOfPraise =({color, bgImage, bgColor}: {color: string, bgImage?
               />
               <div className="p-[16px_0] xs:py-[18px] md:p-[24px_15px] box-border ">
                 <p className="text-[14px] xs:text-[16px] md: leading-[1.4] text-dark-blue">
-                  My kids and I absolutely love Glace! It's our new favorite
+                  My kids and I absolutely love Glace! It&apos;s our new favorite
                   treat.
                 </p>
                 <p className="text-[20px] xs:text-[24px] md:text-[28px] leading-[1] -rotate-6  ml-auto max-w-[66px] xs:max-w-[102px] mt-[16px] text-right text-pink-color ">

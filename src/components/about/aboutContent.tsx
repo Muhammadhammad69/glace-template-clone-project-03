@@ -116,9 +116,9 @@ export const AboutContent = () => {
               </div>
             </div>
             <div className="max-w-[416px] text-[18px] flex flex-col gap-8 " data-aos="fade-up">
-                <p>Hey there, fellow flavor explorers! At Glace, we're all about turning everyday moments into extraordinary ones, one scoop at a time. We're a team of ice cream enthusiasts, flavor fanatics, and all-around sweet treat lovers.</p>
-                <p>We believe that ice cream should be fun, exciting, and downright delicious. That's why we're constantly experimenting with new and unexpected flavor combinations, using only the best ingredients we can get our hands on.</p>
-                <p>From farm-fresh fruits to swirls of pure magic, we put our hearts into every scoop. So come on in, grab a spoon, and let's embark on a flavor adventure together! We promise, your taste buds will thank you."</p>
+                <p>Hey there, fellow flavor explorers! At Glace, We&apos;re all about turning everyday moments into extraordinary ones, one scoop at a time. We&apos;re a team of ice cream enthusiasts, flavor fanatics, and all-around sweet treat lovers.</p>
+                <p>We believe that ice cream should be fun, exciting, and downright delicious. That&apos;s why we&apos;re constantly experimenting with new and unexpected flavor combinations, using only the best ingredients we can get our hands on.</p>
+                <p>From farm-fresh fruits to swirls of pure magic, we put our hearts into every scoop. So come on in, grab a spoon, and let&apos;s embark on a flavor adventure together! We promise, your taste buds will thank you.&quot;</p>
             </div>
           </div>
           <div></div>

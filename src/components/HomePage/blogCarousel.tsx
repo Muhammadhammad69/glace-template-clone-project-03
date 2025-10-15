@@ -15,6 +15,7 @@ import Link from "next/link";
 import { slug } from "@/utils/helperFunction";
 export const BlogCarousel = ({value}: {value: "blog" | "product"})=> {
   const paginationRef = useRef<HTMLDivElement>(null);
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const swiperRef = useRef<any>(null);
   useEffect(() => {
     if (swiperRef.current && paginationRef.current) {

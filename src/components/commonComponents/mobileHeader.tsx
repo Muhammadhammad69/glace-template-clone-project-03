@@ -1,6 +1,6 @@
 "use client";
 
-import { Menu, TextAlignJustify, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import type { Variants } from "motion/react";
 import { stagger } from "motion/react";
 import * as motion from "motion/react-client";
@@ -104,7 +104,7 @@ const itemVariants = {
   },
 };
 
-const colors = ["#FF008C", "#D309E1", "#9C1AFF", "#7700FF", "#4400FF"];
+
 
 const MenuItem = ({ label, href }: { label: string, href:string }) => {
   // const border = `2px solid ${colors[i]}`;
@@ -146,15 +146,15 @@ interface PathProps {
   transition?: { duration: number };
 }
 
-const Path = (props: PathProps) => (
-  <motion.path
-    fill="transparent"
-    strokeWidth="3"
-    stroke="hsl(0, 0%, 18%)"
-    strokeLinecap="round"
-    {...props}
-  />
-);
+// const Path = (props: PathProps) => (
+//   <motion.path
+//     fill="transparent"
+//     strokeWidth="3"
+//     stroke="hsl(0, 0%, 18%)"
+//     strokeLinecap="round"
+//     {...props}
+//   />
+// );
 
 const MenuToggle = ({
   toggle,
@@ -195,30 +195,30 @@ const MenuToggle = ({
  * ==============   Styles   ================
  */
 
-const container: React.CSSProperties = {
-  position: "relative",
-  display: "flex",
-  justifyContent: "flex-start",
-  alignItems: "stretch",
-  flex: 1,
-  width: 500,
-  maxWidth: "100%",
-  height: 400,
-  backgroundColor: "var(--accent)",
-  borderRadius: 20,
-  overflow: "hidden",
-};
+// const container: React.CSSProperties = {
+//   position: "relative",
+//   display: "flex",
+//   justifyContent: "flex-start",
+//   alignItems: "stretch",
+//   flex: 1,
+//   width: 500,
+//   maxWidth: "100%",
+//   height: 400,
+//   backgroundColor: "var(--accent)",
+//   borderRadius: 20,
+//   overflow: "hidden",
+// };
 
 const nav: React.CSSProperties = {};
 
-const background: React.CSSProperties = {
-  backgroundColor: "#f5f5f5",
-  position: "absolute",
-  top: 0,
-  left: 0,
-  bottom: 0,
-  width: 300,
-};
+// const background: React.CSSProperties = {
+//   backgroundColor: "#f5f5f5",
+//   position: "absolute",
+//   top: 0,
+//   left: 0,
+//   bottom: 0,
+//   width: 300,
+// };
 
 const toggleContainer: React.CSSProperties = {
   outline: "none",
@@ -262,20 +262,20 @@ const listItem: React.CSSProperties = {
   fontFamily: "var(--font-oswald-sans)",
 };
 
-const iconPlaceholder: React.CSSProperties = {
-  width: 40,
-  height: 40,
-  borderRadius: "50%",
-  flex: "40px 0",
-  marginRight: 20,
-};
+// const iconPlaceholder: React.CSSProperties = {
+//   width: 40,
+//   height: 40,
+//   borderRadius: "50%",
+//   flex: "40px 0",
+//   marginRight: 20,
+// };
 
-const textPlaceholder: React.CSSProperties = {
-  borderRadius: 5,
-  width: 200,
-  height: 20,
-  flex: 1,
-};
+// const textPlaceholder: React.CSSProperties = {
+//   borderRadius: 5,
+//   width: 200,
+//   height: 20,
+//   flex: 1,
+// };
 
 /**
  * ==============   Utils   ================
