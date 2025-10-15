@@ -1,8 +1,8 @@
 "use client";
 import React, { useEffect } from "react";
 import { Wrapper } from "../wrapper";
-import Image from "next/image";
-import { motion } from "motion/react";
+
+
 import { BlogCard } from "../cards/blogCard";
 import blogs from "@/components/blog.json";
 import { BlogCarousel } from "@/components/HomePage/blogCarousel";

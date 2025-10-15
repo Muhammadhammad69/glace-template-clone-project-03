@@ -140,11 +140,11 @@ const sidebarVariants: Variants = {
   },
 };
 
-interface PathProps {
-  d?: string;
-  variants: Variants;
-  transition?: { duration: number };
-}
+// interface PathProps {
+//   d?: string;
+//   variants: Variants;
+//   transition?: { duration: number };
+// }
 
 // const Path = (props: PathProps) => (
 //   <motion.path

@@ -137,9 +137,9 @@ export const CarouselOne = () =>{
         navigation={false}
         onInit={(swiper) => {
           // Link refs after swiper initialization
-          // @ts-expect-error
+          // @ts-expect-error: Swiper types don't include dynamic navigation refs
           swiper.params.navigation.prevEl = prevRef.current;
-          // @ts-expect-error
+          // @ts-expect-error: Swiper types don't include dynamic navigation refs
           swiper.params.navigation.nextEl = nextRef.current;
           swiper.navigation.init();
           swiper.navigation.update();
