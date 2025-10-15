@@ -1,6 +1,13 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Oswald } from "next/font/google";
 import "./globals.css";
+import {Header} from "@/components/commonComponents/header";
+import {Footer} from "@/components/commonComponents/footer"
+const oswald = Oswald({
+  variable: "--font-oswald-sans",
+  weight: ["200", "300", "400", "500", "600", "700"],
+  subsets: ["latin"],
+});
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,9 +32,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+        className={`${geistSans.variable} ${geistMono.variable} ${oswald.variable} antialiased`}
+      > 
+      <div className="fixed z-99999 top-0 w-full">
+        <Header />
+      </div>
         {children}
+        <Footer />
       </body>
     </html>
   );

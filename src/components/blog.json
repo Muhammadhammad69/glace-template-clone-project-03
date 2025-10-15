@@ -1,0 +1,68 @@
+[
+    {
+        "id": 1,
+        "title": "Elevate Your Dessert Games",
+        "description": "",
+        "topic": "News",
+        "date": "Marach 20, 2025",
+        "image": "/blogs/img_01.webp",
+        "bgImage": "/blogs/bg_img_1_d.webp",
+        "alt": "blog_img_01"
+         
+    },
+    {
+        "id": 2,
+        "title": "Sourcing the Finest Ingredients",
+        "description": "",
+        "topic": "Ideas",
+        "date": "February 05, 2025",
+        "image": "/blogs/img_02.webp",
+        "bgImage": "/blogs/bg_img_2_d.webp",
+        "alt": "blog_img_02"
+         
+    },
+    {
+        "id": 3,
+        "title": "Our Newest Seasonal Creation",
+        "description": "",
+        "topic": "Facts",
+        "date": "Marach 26, 2025",
+        "image": "/blogs/img_03.webp",
+        "bgImage": "/blogs/bg_img_3_d.webp",
+        "alt": "blog_img_03"
+         
+    },
+    {
+        "id": 4,
+        "title": "Diy Ice Cream Sundae Bar",
+        "description": "",
+        "topic": "Ideas",
+        "date": "February 16, 2025",
+        "image": "/blogs/img_04.webp",
+        "bgImage": "/blogs/bg_img_4_d.webp",
+        "alt": "blog_img_04"
+         
+    },
+    {
+        "id": 5,
+        "title": "From Bean to Bar to Scoop",
+        "description": "",
+        "topic": "News",
+        "date": "April 16, 2025",
+        "image": "/blogs/img_05.webp",
+        "bgImage": "/blogs/bg_img_5_d.webp",
+        "alt": "blog_img_05"
+         
+    },
+    {
+        "id": 6,
+        "title": "Cozy Up With Our Autumn Spice",
+        "description": "",
+        "topic": "Facts",
+        "date": "September 16, 2025",
+        "image": "/blogs/img_06.webp",
+        "bgImage": "/blogs/bg_img_6_d.webp",
+        "alt": "blog_img_06"
+         
+    }
+]
